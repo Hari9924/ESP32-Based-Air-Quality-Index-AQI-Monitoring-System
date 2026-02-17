@@ -140,8 +140,4 @@ These were solved using warm-up routines, serial buffer validation, decoupling c
 
 ## License
 
-This project is for educational and research purposes.
-
----
-
-⭐ If you like this project, consider giving it a star!
+This project is for educational and research purposes and has been done as a course project for Electronic Systems Design LAB
